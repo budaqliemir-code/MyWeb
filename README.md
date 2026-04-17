@@ -1,2 +1,2 @@
-# Mənim Appim
-Bu repo APK paylaşmaq üçündür.
+# MyWeb
+İt`s a internet browser!🖥️🖥️✔️💾
